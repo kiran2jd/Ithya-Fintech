@@ -9,7 +9,7 @@ header('X-Content-Type-Options: nosniff');
 header('X-Frame-Options: SAMEORIGIN');
 
 // Configuration
-$recipient_email = 'contact@ithyafintech.com'; // Destination email address
+$recipient_email = 'admin@ithayafintech.com'; // Destination email address
 $site_name = 'ITHAYA Fintech';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
