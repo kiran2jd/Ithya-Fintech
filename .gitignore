@@ -1,0 +1,4 @@
+# Ignore local zip and documents
+*.zip
+*.docx
+"Home page-2.pdf"

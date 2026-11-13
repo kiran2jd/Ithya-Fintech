@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect width="40" height="40" rx="10" fill="#0B132B" stroke="#1E3258" stroke-width="1.5"/>
+  <!-- 3 stylized vertical bars representing 'I' and fintech bars -->
+  <rect x="10" y="14" width="4" height="12" rx="2" fill="#2DD4BF"/>
+  <rect x="18" y="10" width="4" height="20" rx="2" fill="#00DF8F"/>
+  <rect x="26" y="16" width="4" height="10" rx="2" fill="#2DD4BF"/>
+</svg>
