@@ -66,7 +66,7 @@ $existing_logs[] = $log_entry;
 
 // Attempt to dispatch email via standard PHP mail
 $email_subject = "[$site_name Inquiry] New message from " . $name . " - " . $interest;
-$email_body = "You have received a new inquiry on ithyafintech.com:\n\n" .
+$email_body = "You have received a new inquiry on ithayafintech.com:\n\n" .
               "Name: " . $name . "\n" .
               "Company: " . $company . "\n" .
               "Work Email: " . $email . "\n" .
@@ -76,7 +76,7 @@ $email_body = "You have received a new inquiry on ithyafintech.com:\n\n" .
               "----------------------------------------\n" .
               "Sender IP: " . ($_SERVER['REMOTE_ADDR'] ?? 'N/A') . "\n";
 
-$headers = "From: noreply@ithyafintech.com\r\n" .
+$headers = "From: noreply@ithayafintech.com\r\n" .
            "Reply-To: " . $email . "\r\n" .
            "X-Mailer: PHP/" . phpversion();
 
